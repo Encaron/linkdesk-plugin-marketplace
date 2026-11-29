@@ -1,6 +1,6 @@
 {
   "version": "1",
-  "updatedAt": "2026-11-29T16:26:48.131Z",
+  "updatedAt": "2026-11-29T16:41:18.448Z",
   "plugins": [
     {
       "id": "marketplace",
@@ -14,7 +14,7 @@
       "iconSource": "url",
       "marketIcon": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-marketplace/v1.4.42/resources/icon-brand.svg",
       "marketIconSource": "url",
-      "minAppVersion": "0.2.67",
+      "minAppVersion": "0.2.68",
       "category": "productivity",
       "readmeUrl": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-marketplace/v1.4.42/README.md",
       "readmeLocales": {
@@ -23,14 +23,14 @@
       },
       "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-marketplace/releases/download/v1.4.42/marketplace.linkdesk-plugin",
       "size": 203173,
-      "publishedAt": "2026-11-29T16:26:48.131Z",
+      "publishedAt": "2026-11-29T16:41:18.448Z",
       "versions": [
         {
           "version": "1.4.42",
           "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-marketplace/releases/download/v1.4.42/marketplace.linkdesk-plugin",
-          "publishedAt": "2026-11-29T16:26:48.131Z",
+          "publishedAt": "2026-11-29T16:41:18.448Z",
           "changelog": "- 命令分组声明补齐（照归一台账 v2）：27 条命令逐条补 `category` 二级分组（浏览与打开 9 · 市场源 4 · 安装与管理 7 · 状态与偏好 7）；组名英译住 `i18n/en.json`（宿主解析纪律）。\n- `minAppVersion` 0.2.63 → 0.2.67（零兼容口径，随最新壳版）。",
-          "sha256": "5e80cd1016b8c9e6e4dee8cdd49a80a0fb63791ef2148181075e379714bdc593"
+          "sha256": "609e4941fd375f486aeb63ca67c178172670a91c31c81a072e58434124e3193a"
         },
         {
           "version": "1.4.41",
