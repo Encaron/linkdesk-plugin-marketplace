@@ -1,5 +1,10 @@
 # 更新日志
 
+## v1.4.42（2026-11-30）
+
+- 命令分组声明补齐（照归一台账 v2）：27 条命令逐条补 `category` 二级分组（浏览与打开 9 · 市场源 4 · 安装与管理 7 · 状态与偏好 7）；组名英译住 `i18n/en.json`（宿主解析纪律）。
+- `minAppVersion` 0.2.63 → 0.2.67（零兼容口径，随最新壳版）。
+
 ## v1.4.41（2026-11-28）
 
 - **修「官方目录仓」仓库头像 404（实机 protocol-debug.log：`404 NOT FOUND — marketplace/resources/repo-official.svg`）**：该图只被代码按字符串 URL 引用，不在 plugin.json 声明面也不被 README 引用 ⇒ SDK build 随包白名单够不着它 ⇒ 发布 zip 里根本没有这个文件，每台安装版都裂图。
