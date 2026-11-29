@@ -1,30 +1,37 @@
 {
   "version": "1",
-  "updatedAt": "2026-11-28T07:26:27.644Z",
+  "updatedAt": "2026-11-29T16:19:50.976Z",
   "plugins": [
     {
       "id": "marketplace",
       "name": "插件市场",
-      "version": "1.4.41",
+      "version": "1.4.42",
       "description": "浏览、安装和管理插件",
       "author": {
         "name": "Encaron"
       },
-      "icon": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-marketplace/v1.4.41/resources/icon.svg",
+      "icon": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-marketplace/v1.4.42/resources/icon.svg",
       "iconSource": "url",
-      "marketIcon": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-marketplace/v1.4.41/resources/icon-brand.svg",
+      "marketIcon": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-marketplace/v1.4.42/resources/icon-brand.svg",
       "marketIconSource": "url",
-      "minAppVersion": "0.2.63",
+      "minAppVersion": "0.2.67",
       "category": "productivity",
-      "readmeUrl": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-marketplace/v1.4.41/README.md",
+      "readmeUrl": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-marketplace/v1.4.42/README.md",
       "readmeLocales": {
-        "zh": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-marketplace/v1.4.41/README.md",
-        "en": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-marketplace/v1.4.41/docs/readme/en.md"
+        "zh": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-marketplace/v1.4.42/README.md",
+        "en": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-marketplace/v1.4.42/docs/readme/en.md"
       },
-      "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-marketplace/releases/download/v1.4.41/marketplace.linkdesk-plugin",
-      "size": 202910,
-      "publishedAt": "2026-11-28T07:26:27.644Z",
+      "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-marketplace/releases/download/v1.4.42/marketplace.linkdesk-plugin",
+      "size": 203135,
+      "publishedAt": "2026-11-29T16:19:50.976Z",
       "versions": [
+        {
+          "version": "1.4.42",
+          "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-marketplace/releases/download/v1.4.42/marketplace.linkdesk-plugin",
+          "publishedAt": "2026-11-29T16:19:50.976Z",
+          "changelog": "- 命令分组声明补齐（照归一台账 v2）：27 条命令逐条补 `category` 二级分组（浏览与打开 9 · 市场源 4 · 安装与管理 7 · 状态与偏好 7）；组名英译住 `i18n/en.json`（宿主解析纪律）。\n- `minAppVersion` 0.2.63 → 0.2.67（零兼容口径，随最新壳版）。",
+          "sha256": "c20598a44ca348b28d5ecab8105127449710652435db12361bd29ba7d071b49f"
+        },
         {
           "version": "1.4.41",
           "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-marketplace/releases/download/v1.4.41/marketplace.linkdesk-plugin",
@@ -57,7 +64,6 @@
           "version": "1.4.37",
           "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-marketplace/releases/download/v1.4.37/marketplace.linkdesk-plugin",
           "publishedAt": "2026-11-24T21:59:43.553Z",
-          "changelog": "- AI 门外契约补齐：命令声明补 `risk`/`activation`/`returns`/`example`。",
           "sha256": "2ca01c6a18244c0658c4feea2a338cbabd8c9dd8ed58213c4cd548de3fa828be"
         },
         {
