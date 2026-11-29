@@ -734,7 +734,6 @@
   "还没有添加作者源": "No author sources yet",
   "作者自建仓库": "Author-maintained repo",
   "只列出「{{repo}}」里有的分类——点一下在下方展开，再点收起": "Only categories present in \"{{repo}}\" are listed — click to expand below; click again to collapse",
-  "填完整文件夹路径，例如 E:\toolsmy-plugin": "Enter the full folder path, e.g. E:\toolsmy-plugin",
   "添加一个作者市场源（该仓库根目录需有 marketplace.json）：读现作者源 → 判重拦截（空 / 非 http(s) / 官方源 / 已在列表）→ 通过才落盘 marketplace.marketplaceSources；落盘后配置变更自动重拉目录。回执三态：加上了 {ok:true,added} ／ 没变化 {ok:true,noop:true,reason:official|duplicate} ／ 调用不成立 {ok:false,noop:true,reason:empty|bad-url}": "Add an author marketplace source (the repository root must contain marketplace.json): read existing sources, reject empty / non-http(s) / official / already-listed values, then persist to marketplace.marketplaceSources; a config change reloads the catalog. Returns one of: added {ok:true,added}, no change {ok:true,noop:true,reason:official|duplicate}, invalid call {ok:false,noop:true,reason:empty|bad-url}.",
   "打开（或聚焦）插件市场主标签页，并把导航目标复位到首页。回执 {ok, tabId}——store 命令经 openOrFocus，tabId 为壳回执的真实标签 id（超时/无事件时为空串）": "Open (or focus) the Plugin Store tab and reset navigation to the home page. Returns {ok, tabId}; the shell's openOrFocus provides the real tab id (empty string on timeout/no event).",
   "打开插件市场并导航到「全部插件」页——范围 = 当前仓库（currentRepo；19 §七），含仓库卡横排与全部插件网格。回执 {ok, tabId}": "Open the Plugin Store at All Plugins for the current repository (currentRepo): a row of repository cards plus the full plugin grid. Returns {ok, tabId}.",
